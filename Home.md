@@ -1,2 +1,4 @@
 ## 性能压测
-[UUID 性能压测结果](https://github.com/lets-mica/mica-jmh/wiki/uuid-pressure-measurement-result)
+[BeanCopy 性能压测](https://github.com/lets-mica/mica-jmh/wiki/BeanCopy)
+
+[UUID 性能压测结果](https://github.com/lets-mica/mica-jmh/wiki/uuid)
