@@ -1,3 +1,10 @@
+## 压测环境
+
+* OS: macOS Mojave
+* CPU: 2.8 GHz Intel Core i5
+* RAM: 8 GB 1600 MHz DDR3
+* JVM: Oracle 1.8.0_201 64 bits
+
 ## 压测结果
 | Benchmark                  |  Mode  |  Cnt |       Score  |   Error  |  Units | 
 | -------------------------  | ------ | ---- | ------------ | -------- | ------ |
