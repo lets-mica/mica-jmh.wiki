@@ -26,4 +26,4 @@ MicaHttpBenchmark.protoTypeOkHttp  thrpt    5  331.370 ±  19.136  ops/min
 
 ## 解读
 - mica-http 对 okhttp 进行增强，并没有明显的性能损耗，偶尔结果还比 okhttp 表现得好。
-- protoTypeOkHttp 采用的是每次 new OkHttpClient() 性能损耗明显非常明显，所以大家一定要注意。
+- protoTypeOkHttp 采用的是每次 new OkHttpClient() 性能损耗明显非常明显，所以大家在使用时一定要注意。
