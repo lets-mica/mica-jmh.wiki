@@ -16,7 +16,7 @@ DateBenchmark.micaDateUtil    thrpt    5  3394.626 ± 166.744  ops/ms
 ```
 
 ### 结论
-mica v1.2.1 的 date format 简化和提高性能，目前已经接近 hutool，高版本的 jdk 优化了 java.time 下的性能，jdk 11 下非常不错。
+mica v1.2.1 的 date format 简化和提高性能，目前已经接近 hutool，高版本的 jdk 优化了 java.time 下的性能，性能非常不错。
 
 ## mica 1.1.x 版本压力测试
 ### 压测结果
